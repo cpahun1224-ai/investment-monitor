@@ -81,10 +81,10 @@
  },
  "collector": {
   "source": "pykrx",
-  "ok": true,
-  "rows": 107,
-  "error": null,
+  "ok": false,
+  "rows": 0,
+  "error": "ReadTimeout: HTTPSConnectionPool(host='data.krx.co.kr', port=443): Read timed out. (read timeout=15)",
   "intraday_skipped": true
  },
- "generated_at": "2026-12-11T08:59:58+09:00"
+ "generated_at": "2026-12-12T09:25:28+09:00"
 }
