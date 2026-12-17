@@ -1,13 +1,13 @@
 {
  "status": "ok",
- "as_of": "2026-12-16",
+ "as_of": "2026-12-17",
  "reference_low": 4911.28,
  "latest": {
-  "date": "2026-12-16",
-  "close": 5039.69,
-  "ma20": 5103.543,
-  "ma60": 5677.242,
-  "foreign_net_eok": -8888.0,
+  "date": "2026-12-17",
+  "close": 5153.66,
+  "ma20": 5104.3315,
+  "ma60": 5648.2325,
+  "foreign_net_eok": -4258.7,
   "grade": "RED",
   "prev_grade": "RED",
   "events": [],
@@ -15,13 +15,13 @@
   "upgrade_checks": [
    {
     "name": "① 종가 20일선 위",
-    "ok": false,
-    "detail": "종가 5,039.69 / 20일선 5,103.54"
+    "ok": true,
+    "detail": "종가 5,153.66 / 20일선 5,104.33"
    },
    {
     "name": "② 다음 거래일도 20일선 위",
     "ok": false,
-    "detail": "전일 5,010.04 / 전일 20일선 5,104.93"
+    "detail": "전일 5,039.69 / 전일 20일선 5,103.54"
    },
    {
     "name": "③ 기준 저점 위 저점 상승",
@@ -31,14 +31,14 @@
    {
     "name": "④ 2거래일 외국인 순매수 합계 플러스",
     "ok": false,
-    "detail": "합계 -36,969.60억원 (전일 -28,081.60 / 당일 -8,888.00)"
+    "detail": "합계 -13,146.70억원 (전일 -8,888.00 / 당일 -4,258.70)"
    }
   ],
   "downgrade_watch": [
    {
     "name": "기준 저점 위 종가",
     "ok": true,
-    "detail": "종가 5,039.69 / 기준 저점 4,911.28"
+    "detail": "종가 5,153.66 / 기준 저점 4,911.28"
    }
   ],
   "budget_ratio": 0.0,
@@ -74,7 +74,7 @@
   }
  ],
  "data_quality": {
-  "rows": 111,
+  "rows": 112,
   "ma60_history_ok": true,
   "missing_foreign_days": [],
   "manual_days": []
@@ -82,9 +82,9 @@
  "collector": {
   "source": "pykrx",
   "ok": true,
-  "rows": 111,
+  "rows": 112,
   "error": null,
-  "intraday_skipped": true
+  "intraday_skipped": false
  },
- "generated_at": "2026-12-17T02:54:42+09:00"
+ "generated_at": "2026-12-17T23:14:45+09:00"
 }
