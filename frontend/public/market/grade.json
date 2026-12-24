@@ -1,13 +1,13 @@
 {
  "status": "ok",
- "as_of": "2026-12-22",
+ "as_of": "2026-12-24",
  "reference_low": 4911.28,
  "latest": {
-  "date": "2026-12-22",
-  "close": 5173.41,
-  "ma20": 5155.8165,
-  "ma60": 5556.693833333334,
-  "foreign_net_eok": -11243.2,
+  "date": "2026-12-24",
+  "close": 5246.43,
+  "ma20": 5208.874,
+  "ma60": 5501.849166666667,
+  "foreign_net_eok": -3987.3,
   "grade": "RED",
   "prev_grade": "RED",
   "events": [],
@@ -16,12 +16,12 @@
    {
     "name": "① 종가 20일선 위",
     "ok": true,
-    "detail": "종가 5,173.41 / 20일선 5,155.82"
+    "detail": "종가 5,246.43 / 20일선 5,208.87"
    },
    {
     "name": "② 다음 거래일도 20일선 위",
     "ok": true,
-    "detail": "전일 5,290.34 / 전일 20일선 5,147.45"
+    "detail": "전일 5,223.44 / 전일 20일선 5,182.11"
    },
    {
     "name": "③ 기준 저점 위 저점 상승",
@@ -31,14 +31,14 @@
    {
     "name": "④ 2거래일 외국인 순매수 합계 플러스",
     "ok": false,
-    "detail": "합계 -15,999.90억원 (전일 -4,756.70 / 당일 -11,243.20)"
+    "detail": "합계 -3,781.10억원 (전일 206.20 / 당일 -3,987.30)"
    }
   ],
   "downgrade_watch": [
    {
     "name": "기준 저점 위 종가",
     "ok": true,
-    "detail": "종가 5,173.41 / 기준 저점 4,911.28"
+    "detail": "종가 5,246.43 / 기준 저점 4,911.28"
    }
   ],
   "budget_ratio": 0.0,
@@ -47,32 +47,19 @@
  "cio_agenda": [
   "기준 저점 갱신 검토: 판정 기간 최저 종가 4,697.51(2026-11-25)가 현재 기준 4,911.28보다 낮음. 갱신 전까지 ORANGE 조건 ③은 충족 불가."
  ],
- "recent_events": [
-  {
-   "date": "2026-11-25",
-   "events": [
-    "BREAK: 기준 저점 4,911.28 종가 이탈(종가 4,697.51). 다음 거래일 회복 여부 판정"
-   ]
-  },
-  {
-   "date": "2026-11-26",
-   "events": [
-    "CASH_STEP2: 기준 저점 4,911.28 종가 이탈 후 다음 날 회복 실패(종가 4,711.21) → RED 유지 + 현금 복구 2단계 상정"
-   ]
-  }
- ],
+ "recent_events": [],
  "data_quality": {
-  "rows": 115,
+  "rows": 117,
   "ma60_history_ok": true,
   "missing_foreign_days": [],
   "manual_days": []
  },
  "collector": {
   "source": "pykrx",
-  "ok": false,
-  "rows": 0,
-  "error": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)",
+  "ok": true,
+  "rows": 117,
+  "error": null,
   "intraday_skipped": false
  },
- "generated_at": "2026-12-23T23:49:57+09:00"
+ "generated_at": "2026-12-24T23:47:58+09:00"
 }
